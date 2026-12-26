@@ -1,6 +1,6 @@
 # PMOD proto board
 
-My [Kicad library](https://github.com/atoomnetmarc/ATOOMNETKICAD) is used in this project.
+This project uses my [KiCad library](https://github.com/atoomnetmarc/ATOOMNETKICAD).
 
 ![](Kicad/PMOD%20proto%20board.jpg)
 
